@@ -1,0 +1,11 @@
+RULES:
+Select cells that you want to be alive.
+A dead cell becomes alive if:
+it has exactly 3 live neighbors.
+
+A live cell remains alive if:
+it has 2 or 3 live neighbors.
+
+A live cell dies if:
+It has fewer than 2 live neighbors
+It has more than 3 live neighbors
